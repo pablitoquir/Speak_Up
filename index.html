@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Speak Up Instituto de Inglés | Ituzaingó</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&amp;family=Hanken+Grotesk:ital,wght@0,400;0,500;0,600;0,700;1,400&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-primary-container": "#728bbc",
+                    "surface-variant": "#e1e3e4",
+                    "surface-container-lowest": "#ffffff",
+                    "primary-fixed": "#d7e3ff",
+                    "surface-tint": "#445f8c",
+                    "on-tertiary-fixed-variant": "#5e4200",
+                    "on-secondary-container": "#586377",
+                    "on-tertiary-container": "#ab8540",
+                    "secondary-container": "#d5e0f7",
+                    "on-primary": "#ffffff",
+                    "primary": "#000e27",
+                    "surface-bright": "#f8f9fa",
+                    "secondary-fixed": "#d8e3fa",
+                    "on-tertiary": "#ffffff",
+                    "on-primary-fixed": "#001b3e",
+                    "inverse-on-surface": "#f0f1f2",
+                    "tertiary-fixed-dim": "#ebc074",
+                    "surface-container-high": "#e7e8e9",
+                    "inverse-primary": "#adc7fb",
+                    "surface": "#f8f9fa",
+                    "on-primary-fixed-variant": "#2c4773",
+                    "outline": "#747780",
+                    "on-surface": "#191c1d",
+                    "on-surface-variant": "#44474f",
+                    "primary-fixed-dim": "#adc7fb",
+                    "on-error-container": "#93000a",
+                    "tertiary-fixed": "#ffdea9",
+                    "surface-container-highest": "#e1e3e4",
+                    "tertiary-container": "#322100",
+                    "background": "#f8f9fa",
+                    "surface-dim": "#d9dadb",
+                    "on-secondary-fixed": "#111c2c",
+                    "secondary": "#545f72",
+                    "secondary-fixed-dim": "#bcc7dd",
+                    "error": "#ba1a1a",
+                    "on-secondary-fixed-variant": "#3c475a",
+                    "on-tertiary-fixed": "#271900",
+                    "on-background": "#191c1d",
+                    "inverse-surface": "#2e3132",
+                    "outline-variant": "#c4c6d0",
+                    "on-secondary": "#ffffff",
+                    "surface-container": "#edeeef",
+                    "tertiary": "#170d00",
+                    "primary-container": "#00234e",
+                    "on-error": "#ffffff",
+                    "error-container": "#ffdad6",
+                    "surface-container-low": "#f3f4f5",
+                    "whatsapp": "#25D366"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "spacing": {
+                    "base": "8px",
+                    "section-gap": "80px",
+                    "margin-mobile": "16px",
+                    "gutter": "24px",
+                    "margin-desktop": "48px",
+                    "container-max": "1200px"
+            },
+            "fontFamily": {
+                    "display-lg-mobile": ["Libre Caslon Text"],
+                    "label-sm": ["Hanken Grotesk"],
+                    "label-md": ["Hanken Grotesk"],
+                    "display-lg": ["Libre Caslon Text"],
+                    "headline-md": ["Libre Caslon Text"],
+                    "body-lg": ["Hanken Grotesk"],
+                    "body-md": ["Hanken Grotesk"],
+                    "headline-lg": ["Libre Caslon Text"]
+            },
+            "fontSize": {
+                    "display-lg-mobile": ["36px", {"lineHeight": "44px", "fontWeight": "700"}],
+                    "label-sm": ["12px", {"lineHeight": "16px", "fontWeight": "500"}],
+                    "label-md": ["14px", {"lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                    "display-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                    "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                    "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "headline-lg": ["32px", {"lineHeight": "40px", "fontWeight": "600"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .text-shadow-sm { text-shadow: 0 1px 2px rgba(0,0,0,0.1); }
+        .ambient-shadow { box-shadow: 0 20px 40px -20px rgba(0, 14, 39, 0.04); }
+        .course-card:hover { transform: translateY(-4px); transition: all 0.3s ease; }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md overflow-x-hidden">
+<!-- TopNavBar -->
+<nav class="fixed top-0 left-0 w-full z-50 bg-surface dark:bg-surface-container-highest flex justify-between items-center px-margin-mobile md:px-margin-desktop h-20 max-w-container-max mx-auto border-b border-outline-variant dark:border-outline flat no shadows">
+<div class="text-headline-md font-headline-md font-bold text-primary dark:text-primary-fixed flex items-center gap-2">
+<span class="material-symbols-outlined text-4xl" data-icon="school">school</span>
+            Speak Up
+        </div>
+<div class="hidden md:flex items-center gap-8">
+<a class="font-body-md text-body-md text-secondary dark:text-secondary-fixed-dim hover:text-primary-fixed-variant dark:hover:text-primary-fixed transition-colors duration-200" href="#sobre-nosotros">Sobre Nosotros</a>
+<a class="font-body-md text-body-md text-secondary dark:text-secondary-fixed-dim hover:text-primary-fixed-variant dark:hover:text-primary-fixed transition-colors duration-200" href="#cursos">Cursos</a>
+<a class="font-body-md text-body-md text-secondary dark:text-secondary-fixed-dim hover:text-primary-fixed-variant dark:hover:text-primary-fixed transition-colors duration-200" href="#examenes">Exámenes</a>
+<a class="font-body-md text-body-md text-secondary dark:text-secondary-fixed-dim hover:text-primary-fixed-variant dark:hover:text-primary-fixed transition-colors duration-200" href="#contacto">Contacto</a>
+</div>
+<a class="bg-primary text-on-primary px-6 py-2 rounded font-label-md text-label-md hover:opacity-80 transition-opacity uppercase tracking-wider" href="https://wa.me/">
+            Inscribirse
+        </a>
+</nav>
+<main class="pt-20">
+<!-- HERO SECTION -->
+<section class="relative min-h-[85vh] flex items-center overflow-hidden bg-primary text-on-primary">
+<div class="absolute inset-0 z-0">
+<img alt="Classroom" class="w-full h-full object-cover opacity-30" data-alt="A sophisticated academic library interior with rows of leather-bound books and dark wood mahogany tables. Warm, focused task lighting highlights the textures of the paper and wood, creating a mood of serious scholarly pursuit and tradition. The color palette is dominated by deep navy blues and rich earthy tones, reflecting an environment of high-level education and institutional authority." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCbywGBP0qilBc4pmtz6RLkzVUSqyMnJtiLC0wmlqLII3GcCkOAtRZFMepOsUM1WuunH1gtvwbwdcmsON1n37R59nynwpowgnEPXPyAagfcf6rjzYHeZyHbSs3JWPHxwBiAmrV6s6KAgl2V328cl63G6BRCjGJXyyt-CaoTp0Ie5poS_B8vuBF8PVT305onBnmIUpUyeYsae71pbuC04mVet6chsgwSdmhUcvq8Vzx5NoumsRz394-UrE5Mu37Fs2FHaJXd8d6B4LY"/>
+</div>
+<div class="relative z-10 max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop w-full grid grid-cols-1 lg:grid-cols-2 gap-gutter items-center">
+<div class="animate-fadeIn">
+<span class="inline-block py-1 px-3 bg-tertiary-fixed text-on-tertiary-fixed rounded-full text-label-sm font-label-sm mb-6 uppercase tracking-widest">
+                        Ituzaingó - Zona Oeste
+                    </span>
+<h1 class="font-display-lg text-display-lg-mobile md:text-display-lg mb-6 text-white leading-tight">
+                        Excelencia Académica en Inglés en Ituzaingó
+                    </h1>
+<p class="font-body-lg text-body-lg mb-10 text-primary-fixed opacity-90 max-w-xl">
+                        Centro de preparación oficial para exámenes de Cambridge y AACi. Cursos para niños, adolescentes y adultos con un enfoque en resultados reales.
+                    </p>
+<div class="flex flex-col sm:flex-row gap-4">
+<a class="bg-whatsapp text-white px-8 py-4 rounded-lg flex items-center justify-center gap-3 font-label-md text-label-md hover:scale-105 transition-transform shadow-lg" href="https://wa.me/">
+<span class="material-symbols-outlined" data-icon="chat">chat</span>
+                            Inscribirme por WhatsApp
+                        </a>
+<a class="border border-primary-fixed text-primary-fixed px-8 py-4 rounded-lg flex items-center justify-center font-label-md text-label-md hover:bg-primary-fixed hover:text-primary transition-all" href="#cursos">
+                            Ver Cursos
+                        </a>
+</div>
+</div>
+</div>
+</section>
+<!-- SOBRE NOSOTROS -->
+<section class="py-section-gap px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto overflow-hidden" id="sobre-nosotros">
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+<div class="relative">
+<div class="aspect-square bg-surface-container rounded-xl overflow-hidden ambient-shadow">
+<img alt="About us" class="w-full h-full object-cover" data-alt="A group of diverse university students collaborating in a bright, modern learning lounge with large windows. The lighting is natural and airy, enhancing the light-mode UI aesthetic of the space. Neutral tones of slate grey and off-white are used in the furniture and decor, creating a calm and professional atmosphere focused on academic teamwork and success." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCqgANbkQ7g7sduroQtWNOKAUNiPZC2N0hY--tSaDXAf6RX4vlSZTV8wLm7S2Z-6uhXaVvmlIGwKbiOLYIHcp8UxBFm1PIrQf-pWa3uDgYsaMRAwLMpKE4Id4KxOoyXT_tkFHb5Df5JYdpi6qqR3jqe-1r3URO9lTkncUurr1eSg8d7HlCCCgY-wZPiFVRyJLQneldA7u05lSok-RlAsGeL9UnxZrj0cdJsR60tdGmhHRe7yQMa6gU3y4lgMqkv7GowELe1Bdvhi_s"/>
+</div>
+<div class="absolute -bottom-8 -right-8 bg-primary p-8 text-on-primary hidden md:block rounded-lg shadow-xl">
+<p class="font-headline-lg text-headline-lg mb-1">20+</p>
+<p class="font-label-sm text-label-sm opacity-80 uppercase">Años de Trayectoria</p>
+</div>
+</div>
+<div class="space-y-6">
+<h2 class="font-headline-lg text-headline-lg text-primary border-l-4 border-tertiary-fixed pl-6">Sobre Nosotros</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant leading-relaxed">
+                        Bienvenidos a Speak Up Instituto de Inglés. En nuestro centro, la educación no es solo un proceso, sino un compromiso con tu futuro. Con sede en Ituzaingó, nos enorgullece ser un pilar de formación académica en la Zona Oeste.
+                    </p>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                        Te acompañamos en cada etapa de tu formación para alcanzar metas reales y certificadas. Nuestro equipo docente altamente calificado utiliza metodologías dinámicas que aseguran el dominio integral del idioma en un ambiente de rigor y apoyo constante.
+                    </p>
+<div class="pt-6 grid grid-cols-2 gap-4">
+<div class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary" data-icon="verified">verified</span>
+<span class="font-label-md text-label-md">Certificación Oficial</span>
+</div>
+<div class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary" data-icon="groups">groups</span>
+<span class="font-label-md text-label-md">Grupos Reducidos</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- BENEFICIOS BENTO GRID -->
+<section class="bg-surface-container-low py-section-gap">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+<div class="text-center mb-16">
+<h2 class="font-headline-lg text-headline-lg text-primary mb-4">¿Por qué elegir Speak Up?</h2>
+<p class="font-body-md text-body-md text-secondary">Nuestro estándar de calidad nos diferencia en Ituzaingó.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+<!-- Benefit 1 -->
+<div class="bg-surface p-8 border border-outline-variant ambient-shadow flex flex-col items-center text-center">
+<div class="w-16 h-16 bg-primary-fixed rounded-full flex items-center justify-center mb-6 text-primary">
+<span class="material-symbols-outlined text-3xl" data-icon="workspace_premium">workspace_premium</span>
+</div>
+<h3 class="font-headline-md text-headline-md mb-4">Certificación Oficial</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Centro autorizado para la preparación de exámenes internacionales y nacionales de mayor prestigio.</p>
+</div>
+<!-- Benefit 2 -->
+<div class="bg-surface p-8 border border-outline-variant ambient-shadow flex flex-col items-center text-center">
+<div class="w-16 h-16 bg-primary-fixed rounded-full flex items-center justify-center mb-6 text-primary">
+<span class="material-symbols-outlined text-3xl" data-icon="person_search">person_search</span>
+</div>
+<h3 class="font-headline-md text-headline-md mb-4">Trato Personalizado</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Seguimiento individual constante para asegurar que cada alumno alcance su máximo potencial académico.</p>
+</div>
+<!-- Benefit 3 -->
+<div class="bg-surface p-8 border border-outline-variant ambient-shadow flex flex-col items-center text-center">
+<div class="w-16 h-16 bg-primary-fixed rounded-full flex items-center justify-center mb-6 text-primary">
+<span class="material-symbols-outlined text-3xl" data-icon="trending_up">trending_up</span>
+</div>
+<h3 class="font-headline-md text-headline-md mb-4">Nivel Superior</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Altos estándares de exigencia que se traducen en un éxito rotundo en exámenes y aplicaciones profesionales.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- SERVICIOS / CURSOS -->
+<section class="py-section-gap px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto" id="cursos">
+<div class="flex flex-col md:flex-row justify-between items-end mb-12 gap-6">
+<div class="max-w-xl">
+<h2 class="font-headline-lg text-headline-lg text-primary mb-4">Propuesta Educativa</h2>
+<p class="font-body-md text-body-md text-secondary">Explora nuestra variedad de cursos diseñados para cada etapa del aprendizaje del inglés.</p>
+</div>
+<div class="flex gap-2">
+<span class="px-4 py-1 bg-surface-variant text-on-surface-variant rounded text-label-sm">Ituzaingó 2024</span>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter">
+<!-- Course 1 -->
+<div class="bg-surface border border-outline-variant course-card overflow-hidden">
+<div class="h-48 overflow-hidden">
+<img alt="Kids English" class="w-full h-full object-cover" data-alt="A clean, minimalist classroom scene featuring young students engaged in an interactive English lesson. The bright morning light flows through large windows, illuminating a workspace with wooden desks and primary-colored educational posters. The visual style is crisp and editorial, using a palette of soft slates and whites to emphasize a focused yet welcoming learning environment." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAEUPZ9XSBd1-KZ6LfKLrsX8JT2cKmjfXKOT6SVYTnceAYNn1uwOvr0NX23GmJho_8_zuPnO4ojC4PPIeYeRnSheMgSj_gnx89wey5yah9RcCaYZX1aQ-kZBpytS7myk0oR8P-vlVoT-eyAnkWGG64sbS7bHXK9r7gXiYW3-rNTpoKsFO0Uh4UHCW9iB6DaOttICA0glABm18HqRq1WX-NqnA06LheKVcvw4_oEQLcKX6cEmoRn_2v6tlECtbi-b-nJuuDeAwB0PUo"/>
+</div>
+<div class="p-6">
+<span class="text-tertiary-fixed-dim font-label-sm text-label-sm uppercase tracking-widest">Niños y Adolescentes</span>
+<h3 class="font-headline-md text-headline-md mt-2 mb-4">Inglés para Niños y Adolescentes</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6">Aprendizaje estructurado pero dinámico, enfocado en despertar el interés y sentar bases sólidas.</p>
+<a class="text-primary font-label-md text-label-md flex items-center gap-2 hover:gap-3 transition-all" href="#contacto">
+                            Consultar Horarios <span class="material-symbols-outlined" data-icon="arrow_forward">arrow_forward</span>
+</a>
+</div>
+</div>
+<!-- Course 2 -->
+<div class="bg-surface border border-outline-variant course-card overflow-hidden">
+<div class="h-48 overflow-hidden">
+<img alt="Adults English" class="w-full h-full object-cover" data-alt="A professional business setting where an adult student is practicing conversational English with a tutor. The environment is a modern corporate office with glass walls and minimalist furniture. The lighting is high-key and professional, highlighting a sophisticated color palette of navy blue and cool greys, suggesting career advancement and institutional trust." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCwk7Be2Qt_KuCmOodr4X-HXtA-oJTmflQ1UJp3dr0Ne0sElcg-y9WkXdBcFHWjg6V78G0WRhyMu28jZO8HcitKEoWdW0fbh2u3JgtHzNYa8A5ew5kvtUlCgLaa4wcMhaan61Bcs2olJPnnpyRQrSnicUkMKHnvcfgkyJkj1lzga7dxntDiiRooND3-R-bNTK8xycVFVopxBoRiQn3FLoAS5xY-4duPV76CFkxBgmmLwWfFw3T4Pm-Uj3sBQ8AaPujQ1IoGOvSyfCU"/>
+</div>
+<div class="p-6">
+<span class="text-tertiary-fixed-dim font-label-sm text-label-sm uppercase tracking-widest">Profesionales</span>
+<h3 class="font-headline-md text-headline-md mt-2 mb-4">Cursos para Adultos</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6">Desde niveles iniciales hasta avanzados, diseñados para el crecimiento profesional y personal.</p>
+<a class="text-primary font-label-md text-label-md flex items-center gap-2 hover:gap-3 transition-all" href="#contacto">
+                            Consultar Horarios <span class="material-symbols-outlined" data-icon="arrow_forward">arrow_forward</span>
+</a>
+</div>
+</div>
+<!-- Course 3 -->
+<div class="bg-surface border border-outline-variant course-card overflow-hidden" id="examenes">
+<div class="h-48 overflow-hidden">
+<img alt="Exams" class="w-full h-full object-cover" data-alt="Close-up of academic certification documents and a fountain pen on a clean white desk. The lighting is soft and ambient, casting delicate shadows that add a sense of depth and prestige. The overall aesthetic is editorial and academic, focusing on the quality of the paper and the elegance of the setting, using a classic professional color scheme of deep blues and ivory." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBJs-CrVSz2Ayb_XEQjmzCTCzzOFMj2cv-b112bFb7khHkTMMucL7GC1eX3SR5nD-DnEK4_LiMm2vTPL1e1mPfUmvZIRhvvfMZnRXr_efdzbsLId6Aqn7a_8x-uI4tceAgu90phKK4tA37iYksYGIzl4oyXYwMPdQX-bJ76YaO6MfoKvebP1_SmfPw3j8kPb_VtwXtNhQvcEZdKzmabE00iXf7ecubz8t-KnP5CHJNCryCHlAEIJyIi8FJgUsk0h0DxL8JhFcEggRM"/>
+</div>
+<div class="p-6">
+<span class="text-tertiary-fixed-dim font-label-sm text-label-sm uppercase tracking-widest">Certificación Nacional</span>
+<h3 class="font-headline-md text-headline-md mt-2 mb-4">Exámenes Nacionales AACi</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6">Preparación integral para las certificaciones nacionales de la Asociación Argentina de Cultura Inglesa.</p>
+<a class="text-primary font-label-md text-label-md flex items-center gap-2 hover:gap-3 transition-all" href="#contacto">
+                            Consultar Horarios <span class="material-symbols-outlined" data-icon="arrow_forward">arrow_forward</span>
+</a>
+</div>
+</div>
+<!-- Course 4 -->
+<div class="bg-surface border border-outline-variant course-card overflow-hidden">
+<div class="h-48 overflow-hidden">
+<img alt="Cambridge" class="w-full h-full object-cover" data-alt="An official Cambridge examination center setting with students focused on their exam papers in a quiet, high-ceilinged hall. The lighting is bright and uniform, creating a serious yet calm atmosphere. The design reflects institutional rigor with a palette of deep blues and whites, capturing the high-stakes environment of international language certifications." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDIvs6jkWGliMqww3jwuZWBv7ZvhTUePoJYCmt8rC-SLWt_blSQHmQdEOXo0DkI0-sOiTEbZey5ePFFYwRIm3qJ3h5e29vCFA4MVpKHGnxV-ElyOqJSGCZWPrIWA-7lfIG8AQLD-xmlhH7qB6BLXq3b9qk_BjKJgvUNLo-0LmGc9KaVeds38JAJ7GbRzh3dYQi4LEtHq5UOC3zlWANBwswp51uWXldsor7ud2Lv6ZVTXCettC8x6TT5I8JTFR7S43zhE_wg8h0OncY"/>
+</div>
+<div class="p-6">
+<span class="text-tertiary-fixed-dim font-label-sm text-label-sm uppercase tracking-widest">Certificación Internacional</span>
+<h3 class="font-headline-md text-headline-md mt-2 mb-4">Exámenes Cambridge</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6">Especialización en FCE, CAE y CPE. Entrenamiento intensivo para asegurar el éxito internacional.</p>
+<a class="text-primary font-label-md text-label-md flex items-center gap-2 hover:gap-3 transition-all" href="#contacto">
+                            Consultar Horarios <span class="material-symbols-outlined" data-icon="arrow_forward">arrow_forward</span>
+</a>
+</div>
+</div>
+<!-- Course 5 -->
+<div class="bg-surface border border-outline-variant course-card overflow-hidden">
+<div class="h-48 overflow-hidden">
+<img alt="Conversation" class="w-full h-full object-cover" data-alt="A small, focused group conversation workshop happening in a cozy, academic lounge setting. Students are engaged in lively discussion, with notebooks and coffee cups on the table. The lighting is warm and inviting, highlighting a comfortable yet professional atmosphere with a color palette of navy, grey, and touches of gold, representing a premium learning experience." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDjcoGA5TTGJjo9uTKIWRghQHPtRyAVBBgnaE6EpHUxDUkUhv3iyjttuz7AhqxlzS6EqOzsa4_u2Oj4HVVitL8DVyRDS6L2go4KImMArvsU-uc9z-6AU9EWAppgjX_eJFd3M2Z2yzjyqVDrIw1f_d_PRuCV9guBZt_vGkvsaIbIyB9pjZRw5BXBv_ZqlbDy4kGqGBdmBW9X0uuTiPh91x5d30B2jgKBgUc7aZSyBa6xBCODEr9WMx9YMm88_2XqxTB4ccyga0Lc4bg"/>
+</div>
+<div class="p-6">
+<span class="text-tertiary-fixed-dim font-label-sm text-label-sm uppercase tracking-widest">Fluidez</span>
+<h3 class="font-headline-md text-headline-md mt-2 mb-4">Talleres de Conversación</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6">Práctica intensiva para desarrollar fluidez y comunicación efectiva en contextos reales.</p>
+<a class="text-primary font-label-md text-label-md flex items-center gap-2 hover:gap-3 transition-all" href="#contacto">
+                            Consultar Horarios <span class="material-symbols-outlined" data-icon="arrow_forward">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+</section>
+<!-- TESTIMONIALS SECTION -->
+<section class="bg-primary py-section-gap overflow-hidden">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+<div class="text-center mb-16">
+<h2 class="font-headline-lg text-headline-lg text-white mb-4">Lo que dicen nuestros alumnos</h2>
+<div class="h-1 w-20 bg-tertiary-fixed mx-auto"></div>
+</div>
+<div class="flex flex-col md:flex-row gap-gutter justify-center items-center">
+<div class="bg-white p-4 rounded-xl shadow-lg transform -rotate-1 hover:rotate-0 transition-transform">
+<img alt="Testimonial 1" class="w-full h-auto rounded" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAoIf6QhTiZXqvmf0t5sbRaFE9DR2HVHKMzmcUsQUfRYhqJ9d8JzIThVxibxKpehKx17ztz3FEKOHXZI8qwORxRRvyGtVIG7Ag-Xr2OLqVqiTz8yHnD-wudmDSbXGk-2PTK1fcspp1jAwvUz9932wUAK5grj0F7AG2Gbn5wqnZvoCO3j_VGNYt43BMqDKA1dmAjBSjytRzXWaDYIHAZKdsrqizneRcSaE57MMrVy32DlZb-wU8VBjrW8juhnJVMx2t-BPkTYLaqMJ8" style="content: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDPYsm30GqKukITpBFt_IVFJrJIHDk9qjgkjDIpX6_QHshGQ13oZwwKXZx3xW4mlliqFt9pUJ23B5rXHoVIxK-DnoZ6RWXCaTauJ3IYyXI9pGnufxRrjL30_-AGwgW5-ywIcITgE90JoAWJUgIpPkaqVBv_-JOjI_ygpESztYT09V1zyeCY8QXPJI7nATMquG2xdyfdxdWcjsrfBvd1TsiDesBAMcsR_SF6df0LAGNDTQbJUJfi-7kkBRRhOsRBGA2ujQ7Hy8Mpo4Q')"/>
+</div>
+<div class="bg-white p-4 rounded-xl shadow-lg transform rotate-2 hover:rotate-0 transition-transform">
+<img alt="Testimonial 2" class="w-full h-auto rounded" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBciDdeBdzfH-_u8utKAUxqI3TPuamhNlLEkxk98UnT50xAjDlV8TDsFXxCK1zVvcumHB296PRv8wxWYTkGEquv7s1q6WxJKvPPSMVQ8gRqdZR9fQe2m9GmD3qX_SHtYufarL2uZSfmzh-wCcFbLESEKrAjv2zUraW4iwgO7Ewh32EnE2zvHI92flol7YD6XXcmGWlIRrbzten0v6HMQ8rbaQ5Lue6bbcNHxXvrfWvIdDRMk8WHE44gkw2ftMWaDrU1RWQ-6urfZNM" style="content: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBZ8xi-LkQny83DS6ogylotFRGvAUJrvI_CVzn-Odnl0r7q4lie-EJ1pYUFbRNZq0snTKwiwsxq9zVTKDqT6Yyq74_GYZad23ixUkdto5WX80ElUQTAJu1DNt4diXBCLqWW9U1y5Mf4agLh5PEdFVbzRRPjTistjKG1OizuhHtnG4grAbMU14AnPkMDQJYf3-a9WuBiMSY0KJ6072ZPjKBGOiSUtuaATULB9djUke8NUhn6Yrp8868NFNY_iaMooqZ2QGIo3OnDP_U')"/>
+</div>
+<div class="bg-white p-4 rounded-xl shadow-lg transform -rotate-2 hover:rotate-0 transition-transform">
+<img alt="Testimonial 3" class="w-full h-auto rounded" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD0oX4oLuA1HyFeoM7kmjB19UP7EE2SiYxkRhDOJTuISpNLb5cNRdzk-47mmEgIdfBBuqSav-5x5e_rOE_gFhT9Un8lICDQ2hksaXAT-RdEyWHrBpalxZ_8DyQ_YkdgURt985nUYiJdy2nREta_ZAcOxA6r8AHiKq6-uUzzbsgfVDM9SvtuvHUJgYhlrKdzs3VR-cDGI3ioYqDpDv7AzcBWLNVD38GBNC5T7FChRMQd8QB-n_nJxFNjwsOAkAyQjUUqVOxolpPM7m8" style="content: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAOeLpW2uSPekZabcTPe3sgWJVPNXliQ-bkWv9RxDZ-nUmG3LWUbL87yvQGqk_kvWaL7W6iUlEQTk6QH0reF7aIlQjIqfhpzNAPF8CS0JgYQ9vyqOg6dwUWZZhl-JOC42uhSwxjdptHdAaQWMkk63k7A4Vc8UD4PQZRyu6Bp8URuoRU7uHy1wTOLwBei_QXCyLAehYE0Sh2AlArLXMELcQxwwe1Hz_1DS0iD2U8Zg246sD2qAi22pIai0rJKu7Fkj5JZVkQp2JUD1s')"/>
+</div>
+</div>
+</div>
+</section>
+<!-- CONTACT & LOCATION -->
+<section class="py-section-gap max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop" id="contacto">
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-16">
+<!-- Form Side -->
+<div>
+<h2 class="font-headline-lg text-headline-lg text-primary mb-6">Contactanos</h2>
+<p class="font-body-md text-body-md text-secondary mb-10">Completá el formulario y nos pondremos en contacto a la brevedad para asesorarte sobre tu nivel y objetivos.</p>
+<form class="space-y-6">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div>
+<label class="block font-label-md text-label-md text-primary mb-2">Nombre Completo</label>
+<input class="w-full bg-surface-container-low border-0 border-b border-outline-variant focus:border-primary focus:ring-0 px-4 py-3" placeholder="Tu nombre..." type="text"/>
+</div>
+<div>
+<label class="block font-label-md text-label-md text-primary mb-2">Teléfono</label>
+<input class="w-full bg-surface-container-low border-0 border-b border-outline-variant focus:border-primary focus:ring-0 px-4 py-3" placeholder="Tu celular..." type="tel"/>
+</div>
+</div>
+<div>
+<label class="block font-label-md text-label-md text-primary mb-2">Email</label>
+<input class="w-full bg-surface-container-low border-0 border-b border-outline-variant focus:border-primary focus:ring-0 px-4 py-3" placeholder="tuemail@ejemplo.com" type="email"/>
+</div>
+<div>
+<label class="block font-label-md text-label-md text-primary mb-2">Objetivo del Curso</label>
+<select class="w-full bg-surface-container-low border-0 border-b border-outline-variant focus:border-primary focus:ring-0 px-4 py-3">
+<option>Inglés general</option>
+<option>Examen AACi</option>
+<option>Examen Cambridge</option>
+<option>Apoyo laboral</option>
+</select>
+</div>
+<div>
+<label class="block font-label-md text-label-md text-primary mb-2">Mensaje</label>
+<textarea class="w-full bg-surface-container-low border-0 border-b border-outline-variant focus:border-primary focus:ring-0 px-4 py-3" placeholder="Contanos tus dudas..." rows="4"></textarea>
+</div>
+<button class="w-full bg-primary text-on-primary py-4 rounded font-label-md text-label-md uppercase tracking-widest hover:bg-opacity-90 transition-all" type="submit">
+                            Enviar Consulta
+                        </button>
+</form>
+<div class="mt-8 flex items-center justify-center p-6 bg-whatsapp/10 rounded-lg border border-whatsapp/20">
+<a class="flex items-center gap-3 text-whatsapp font-bold text-headline-md" href="https://wa.me/">
+<span class="material-symbols-outlined text-4xl" data-icon="chat">chat</span>
+                            WhatsApp Directo
+                        </a>
+</div>
+</div>
+<!-- Info Side -->
+<div class="space-y-12">
+<div>
+<h3 class="font-headline-md text-headline-md text-primary mb-6 flex items-center gap-2">
+<span class="material-symbols-outlined" data-icon="location_on">location_on</span>
+                            Nuestra Sede
+                        </h3>
+<p class="font-body-lg text-body-lg text-on-surface mb-2">Dr. Nicolás Repetto 242, Ituzaingó</p>
+<p class="font-body-md text-body-md text-secondary">Atendemos Ituzaingó y zonas aledaña en el Oeste de Buenos Aires.</p>
+<div class="mt-8 w-full h-[300px] bg-surface-container-high rounded-lg overflow-hidden relative">
+<!-- Map Placeholder -->
+<div class="absolute inset-0 flex items-center justify-center bg-slate-200">
+<div class="text-center">
+<span class="material-symbols-outlined text-primary text-5xl mb-2" data-icon="map">map</span>
+<p class="font-label-md text-label-md text-primary">MAPA EN ITUZAINGÓ</p>
+<span class="hidden" data-location="Dr. Nicolás Repetto 242, Ituzaingó, Buenos Aires"></span>
+</div>
+</div>
+</div>
+</div>
+<div class="bg-surface-container p-8 border border-outline-variant">
+<h3 class="font-headline-md text-headline-md text-primary mb-6 flex items-center gap-2">
+<span class="material-symbols-outlined" data-icon="schedule">schedule</span>
+                            Horarios de Atención
+                        </h3>
+<ul class="space-y-3 font-body-md text-body-md">
+<li class="flex justify-between border-b border-outline-variant pb-2">
+<span>Lunes a Viernes</span>
+<span class="font-bold">14:00 - 20:30 hs</span>
+</li>
+<li class="flex justify-between text-on-surface-variant opacity-60">
+<span>Sábados y Domingos</span>
+<span>Cerrado</span>
+</li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full py-section-gap px-margin-mobile md:px-margin-desktop bg-primary dark:bg-surface-container-lowest text-on-primary dark:text-on-surface grid grid-cols-1 md:grid-cols-3 gap-gutter max-w-container-max mx-auto flat no shadows">
+<div class="space-y-4">
+<div class="text-headline-md font-headline-md text-on-primary dark:text-on-surface">Speak Up</div>
+<p class="font-body-md text-body-md text-secondary-container dark:text-on-secondary-container">Instituto de Inglés con excelencia académica en Ituzaingó. Preparación oficial para exámenes Cambridge y AACi.</p>
+</div>
+<div class="flex flex-col gap-4">
+<h4 class="font-label-md text-label-md uppercase tracking-widest text-tertiary-fixed">Secciones</h4>
+<a class="font-body-md text-body-md text-secondary-container dark:text-on-secondary-container hover:text-white dark:hover:text-primary transition-colors" href="#sobre-nosotros">Sobre Nosotros</a>
+<a class="font-body-md text-body-md text-secondary-container dark:text-on-secondary-container hover:text-white dark:hover:text-primary transition-colors" href="#cursos">Cursos</a>
+<a class="font-body-md text-body-md text-secondary-container dark:text-on-secondary-container hover:text-white dark:hover:text-primary transition-colors" href="#examenes">Exámenes</a>
+<a class="font-body-md text-body-md text-secondary-container dark:text-on-secondary-container hover:text-white dark:hover:text-primary transition-colors" href="#contacto">Contacto</a>
+</div>
+<div class="space-y-4">
+<h4 class="font-label-md text-label-md uppercase tracking-widest text-tertiary-fixed">Legal</h4>
+<div class="flex flex-col gap-4">
+<a class="font-body-md text-body-md text-secondary-container dark:text-on-secondary-container hover:text-white dark:hover:text-primary transition-colors" href="#">Privacidad</a>
+<a class="font-body-md text-body-md text-secondary-container dark:text-on-secondary-container hover:text-white dark:hover:text-primary transition-colors" href="#">Términos</a>
+<a class="font-body-md text-body-md text-secondary-container dark:text-on-secondary-container hover:text-white dark:hover:text-primary transition-colors" href="#">Preguntas Frecuentes</a>
+</div>
+<p class="pt-8 text-label-sm text-secondary-container opacity-60">© 2024 Speak Up Instituto de Inglés. Todos los derechos reservados.</p>
+</div>
+</footer>
+<script>
+        // Simple reveal animation observer
+        const observerOptions = {
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('opacity-100');
+                    entry.target.classList.remove('opacity-0', 'translate-y-10');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('section').forEach(section => {
+            section.classList.add('transition-all', 'duration-700', 'opacity-0', 'translate-y-10');
+            observer.observe(section);
+        });
+    </script>
+</body></html>
